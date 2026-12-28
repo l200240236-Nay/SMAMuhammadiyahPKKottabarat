@@ -1,6 +1,17 @@
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Next.js
+.next/
+**/.next/
+out/
+
+# Environment
 .env
-.venv/
-db.sqlite3
-media/
-staticfiles/
-__pycache__/
+.env.local
+.env.production
+
+# Build
+dist/
+build/
