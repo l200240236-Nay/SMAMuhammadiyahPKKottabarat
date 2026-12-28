@@ -1,0 +1,5 @@
+[project]
+name="backend"
+version="0.1.0"
+requires-python=">=3.12"
+dependencies=["django>=6,<7","djangorestframework>=3.17","django-cors-headers","drf-spectacular","djangorestframework-simplejwt","dj-database-url","psycopg[binary]","pillow","gunicorn","whitenoise","python-dotenv"]
