@@ -1,0 +1,8 @@
+{
+  "/agenda/page": "app/agenda/page.js",
+  "/berita/page": "app/berita/page.js",
+  "/kontak/page": "app/kontak/page.js",
+  "/layanan/page": "app/layanan/page.js",
+  "/page": "app/page.js",
+  "/profil/page": "app/profil/page.js"
+}

@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 3, "column": 0}, "map": {"version":3,"sources":["file:///C:/Users/Lenovo%20LOQ/OneDrive/Documents/Semester_5/Frameworks/sma-muhpk-frontend/frontend/app/loading.js"],"sourcesContent":["export default ()=><p>Memuat…</p>;\n"],"names":[],"mappings":";;;;;;uCAAe,kBAAI,8OAAC;kBAAE"}}]
+}

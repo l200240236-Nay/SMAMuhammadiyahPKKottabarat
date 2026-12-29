@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 3, "column": 0}, "map": {"version":3,"sources":["file:///C:/Users/Lenovo%20LOQ/OneDrive/Documents/Semester_5/Frameworks/sma-muhpk-frontend/frontend/app/error.js"],"sourcesContent":["\"use client\";\nexport default ({reset})=><><p>Data tidak bisa dimuat. Pastikan API berjalan.</p><button onClick={reset}>Coba lagi</button></>;\n"],"names":["reset","onClick"],"mappings":";;;;;AAAA;;uCACe,CAAC,EAACA,KAAK,EAAC,iBAAG;;0BAAE,8OAAC;0BAAE;;;;;;0BAAkD,8OAAC;gBAAOC,SAASD;0BAAO"}},
+    {"offset": {"line": 36, "column": 0}, "map": {"version":3,"sources":["file:///C:/Users/Lenovo%20LOQ/OneDrive/Documents/Semester_5/Frameworks/sma-muhpk-frontend/frontend/node_modules/next/src/server/route-modules/app-page/vendored/ssr/react-jsx-dev-runtime.ts"],"sourcesContent":["module.exports = (\n  require('../../module.compiled') as typeof import('../../module.compiled')\n).vendored['react-ssr']!.ReactJsxDevRuntime\n"],"names":["module","exports","require","vendored","ReactJsxDevRuntime"],"mappings":"AAAAA,OAAOC,OAAO,GACZC,QAAQ,4HACRC,QAAQ,CAAC,YAAY,CAAEC,kBAAkB","ignoreList":[0]}}]
+}
