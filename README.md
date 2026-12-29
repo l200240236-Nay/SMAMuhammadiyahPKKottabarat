@@ -21,8 +21,7 @@ Tugas 2 Pemrograman Web berbasis Framework. **Bukan website resmi sekolah.**
 - Nama: SMA Muhammadiyah Program Khusus Kottabarat Surakarta
 - Jenis: AUM pendidikan
 - Wilayah: Surakarta
-- Organisasi induk: [isi setelah dikonfirmasi]
-- Pengurus pemberi izin: [nama dan jabatan] (izin sudah diberikan)
+- Pengurus pemberi izin: (izin sudah diberikan)
 
 ## Sumber data
 
